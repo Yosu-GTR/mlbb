@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Free Fire - Flashcards</title>
+    <link rel="stylesheet" href="flashcards.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Free Fire</h1>
+      <p>¡Pon a prueba tus conocimientos sobre el juego!</p>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="modos_de_juego.html">Modos de Juego</a></li>
+        <li><a href="galeria.html">Galería</a></li>
+        <li><a href="flashcards.html">Flashcards</a></li>
+      </ul>
+    </nav>
+
+    <div class="container">
+      <section class="content-section">
+        <h2>Desafía tu Mente con Flashcards de Free Fire</h2>
+        <p>
+          Aprende datos interesantes y pon a prueba lo que sabes sobre
+          personajes, armas, estrategias y más de Free Fire. ¡Simplemente haz
+          clic en una tarjeta para ver la respuesta!
+        </p>
+      </section>
+
+      <section class="content-section">
+        <h2>¿Cuánto sabes de Free Fire?</h2>
+        <div class="flashcards-grid">
+          <!-- Flashcard 1 -->
+          <div class="flashcard-container">
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+              <div class="flashcard-face flashcard-front">
+                ¿Cuál es el objetivo principal del modo Battle Royale?
+              </div>
+              <div class="flashcard-face flashcard-back">
+                <h4>Respuesta:</h4>
+                Ser el último jugador o equipo en pie en el campo de batalla.
+              </div>
+            </div>
+          </div>
+
+          <!-- Flashcard 2 -->
+          <div class="flashcard-container">
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+              <div class="flashcard-face flashcard-front">
+                Nombra un personaje con una habilidad activa para curarse
+                rápidamente.
+              </div>
+              <div class="flashcard-face flashcard-back">
+                <h4>Respuesta:</h4>
+                Alok con "Ritmo de Fiesta" es un buen ejemplo.
+              </div>
+            </div>
+          </div>
+
+          <!-- Flashcard 3 -->
+          <div class="flashcard-container">
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+              <div class="flashcard-face flashcard-front">
+                ¿Qué significa "BOOYAH!" en Free Fire?
+              </div>
+              <div class="flashcard-face flashcard-back">
+                <h4>Respuesta:</h4>
+                ¡Es la expresión de victoria cuando ganas una partida!
+              </div>
+            </div>
+          </div>
+
+          <!-- Flashcard 4 -->
+          <div class="flashcard-container">
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+              <div class="flashcard-face flashcard-front">
+                ¿Cuántos jugadores caen en la isla en un Battle Royale clásico?
+              </div>
+              <div class="flashcard-face flashcard-back">
+                <h4>Respuesta:</h4>
+                50 jugadores.
+              </div>
+            </div>
+          </div>
+
+          <!-- Flashcard 5 -->
+          <div class="flashcard-container">
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+              <div class="flashcard-face flashcard-front">
+                Menciona un arma de larga distancia muy popular.
+              </div>
+              <div class="flashcard-face flashcard-back">
+                <h4>Respuesta:</h4>
+                ¡Las armas de asalto como la SCAR o el AK47!
+              </div>
+            </div>
+          </div>
+
+          <!-- Flashcard 6 -->
+          <div class="flashcard-container">
+            <div class="flashcard" onclick="this.classList.toggle('flipped')">
+              <div class="flashcard-face flashcard-front">
+                ¿Qué objeto usas para reanimar a un compañero caído en Duelo de
+                Escuadras?
+              </div>
+              <div class="flashcard-face flashcard-back">
+                <h4>Respuesta:</h4>
+                Un Botiquín (Kit de Restauración).
+              </div>
+            </div>
+          </div>
+
+          <!-- Puedes añadir más flashcards aquí -->
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <p>&copy; 2023 Free Fire Fan Page. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+      // No necesitamos JavaScript adicional más allá del onclick en el HTML.
+      // La función this.classList.toggle('flipped') en el onclick de cada flashcard
+      // es suficiente para agregar/quitar la clase 'flipped' que el CSS usa para voltear la tarjeta.
+    </script>
+  </body>
+</html>

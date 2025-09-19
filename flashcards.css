@@ -1,0 +1,103 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+  color: #333;
+}
+header {
+  background-color: #e44d26; /* Color de Free Fire */
+  color: white;
+  padding: 1em 0;
+  text-align: center;
+}
+nav ul {
+  list-style: none;
+  padding: 0;
+  background-color: #333;
+  text-align: center;
+}
+nav ul li {
+  display: inline;
+  margin: 0 15px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 0;
+  display: inline-block;
+}
+.container {
+  width: 80%;
+  margin: auto;
+  overflow: hidden;
+  padding: 20px 0;
+}
+.content-section {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos de las Flashcards */
+.flashcards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  padding: 20px 0;
+  justify-content: center; /* Centrar las tarjetas */
+}
+.flashcard-container {
+  width: 100%;
+  height: 200px; /* Altura fija para todas las tarjetas */
+  perspective: 1000px; /* Crea el contexto para el 3D del volteo */
+}
+.flashcard {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d; /* Permite voltear el contenido */
+  transition: transform 0.6s ease; /* Suaviza el efecto de volteo */
+  cursor: pointer;
+}
+.flashcard.flipped {
+  transform: rotateY(180deg);
+}
+.flashcard-face {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden; /* Oculta la cara trasera cuando está al revés */
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 15px;
+  box-sizing: border-box; /* Incluye padding en el tamaño */
+  font-size: 1.2em;
+  color: #333;
+}
+.flashcard-front {
+  background-color: #ffe0b2; /* Color cálido */
+  border: 2px solid #ff9800;
+}
+.flashcard-back {
+  background-color: #bbdefb; /* Color frío */
+  border: 2px solid #2196f3;
+  transform: rotateY(180deg); /* La cara trasera está inicialmente volteada */
+  color: #333;
+}
+.flashcard-back h4 {
+  color: #2196f3;
+  margin-bottom: 5px;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #333;
+  color: white;
+}
